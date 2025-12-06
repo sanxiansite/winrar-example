@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.35213.121
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "WinExeDemo", "WinExeDemo\WinExeDemo.vcxproj", "{4EBB7E1A-B1A6-43DF-AC6C-5C5BC86D3B93}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4EBB7E1A-B1A6-43DF-AC6C-5C5BC86D3B93}.Debug|x64.ActiveCfg = Debug|x64
+		{4EBB7E1A-B1A6-43DF-AC6C-5C5BC86D3B93}.Debug|x64.Build.0 = Debug|x64
+		{4EBB7E1A-B1A6-43DF-AC6C-5C5BC86D3B93}.Release|x64.ActiveCfg = Release|x64
+		{4EBB7E1A-B1A6-43DF-AC6C-5C5BC86D3B93}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3A9B8F30-12B0-4FFB-91D4-CAF18F3E0643}
+	EndGlobalSection
+EndGlobal

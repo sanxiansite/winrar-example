@@ -1,0 +1,5 @@
+TempMode
+Silent=1
+Overwrite=1
+
+Setup=WinExePath/WinExeDemo.exe
